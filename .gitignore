@@ -1,0 +1,28 @@
+# Sensitive files
+*.secret
+*.key
+*_history
+*.log
+
+# OS files
+.DS_Store
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Local machine-specific configs
+local.sh
+secrets.sh
+
+# Nvim plugin data (if using lazy.nvim or packer)
+config/nvim/lazy-lock.json
+config/nvim/plugin/packer_compiled.lua
+
+# Node modules (if any)
+node_modules/
